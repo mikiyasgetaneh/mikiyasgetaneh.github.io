@@ -206,36 +206,35 @@
     }
 
     /* Hero typing cursor */
-.cursor {
-  display:inline-block;
-  background-color:#4facfe;
-  width:2px;
-  margin-left:2px;
-  animation: blink 0.7s infinite;
-}
-@keyframes blink {
-  0%,50%,100% {opacity:1;}
-  25%,75% {opacity:0;}
-}
+    .cursor {
+      display:inline-block;
+      background-color:#4facfe;
+      width:2px;
+      margin-left:2px;
+      animation: blink 0.7s infinite;
+    }
+    @keyframes blink {
+      0%,50%,100% {opacity:1;}
+      25%,75% {opacity:0;}
+    }
 
-/* Pulsing buttons */
-.btn-primary, .btn-secondary {
-  animation: pulse 2s infinite;
-}
-@keyframes pulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.05); }
-}
+    /* Pulsing buttons */
+    .btn-primary, .btn-secondary {
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
 
-/* Particles canvas */
-#particles {
-  position:absolute;
-  top:0; left:0;
-  width:100%; height:100%;
-  pointer-events:none;
-  z-index:0;
-}
-
+    /* Particles canvas */
+    #particles {
+      position:absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      pointer-events:none;
+      z-index:0;
+    }
 
     /* ---------------- SECTIONS GENERAL ---------------- */
     section {
@@ -539,41 +538,85 @@
       border: none;
     }
 
-     /* ---------------- FOOTER ---------------- */
-    footer {background: linear-gradient(180deg, #070b14, #0b0f1a); padding:60px 8% 30px; position:relative; text-align:center; overflow:hidden;}
-    footer .footer-glow {position:absolute; top:-80px; left:50%; transform:translateX(-50%); width:400px; height:400px; background:linear-gradient(135deg,#4facfe,#7f7fd5); border-radius:50%; filter:blur(120px); opacity:0.3;}
-    footer h2 {font-size:1.8rem; margin-bottom:15px; background:linear-gradient(135deg,#4facfe,#7f7fd5); -webkit-background-clip:text; -webkit-text-fill-color:transparent; font-weight:700; position:relative; z-index:1;}
-    footer p {color:#cfd8ff; margin-bottom:25px; font-size:1rem; position:relative; z-index:1;}
-    footer .social-icons {display:flex; justify-content:center; gap:20px; margin-bottom:30px; position:relative; z-index:1;}
-    footer .social-icons a {font-size:1.3rem; color:#cfd8ff; transition:0.3s;}
-    footer .social-icons a:hover {color:#4facfe; transform:scale(1.2);}
-    footer .footer-divider {width:100%; height:1px; background:linear-gradient(135deg, transparent, #4facfe, #7f7fd5, transparent); margin-bottom:20px; position:relative; z-index:1;}
-    footer .copyright {font-size:0.9rem; color:#aab0ff; position:relative; z-index:1;}
-    footer .copyright span {background:linear-gradient(135deg,#4facfe,#7f7fd5); -webkit-background-clip:text; -webkit-text-fill-color:transparent; font-weight:600;}
+    /* ---------------- FOOTER ---------------- */
+    footer {
+      background: linear-gradient(180deg, #070b14, #0b0f1a);
+      padding:60px 8% 30px;
+      position:relative;
+      text-align:center;
+      overflow:hidden;
+    }
+    footer .footer-glow {
+      position:absolute;
+      top:-80px;
+      left:50%;
+      transform:translateX(-50%);
+      width:400px;
+      height:400px;
+      background:linear-gradient(135deg,#4facfe,#7f7fd5);
+      border-radius:50%;
+      filter:blur(120px);
+      opacity:0.3;
+    }
+    footer h2 {
+      font-size:1.8rem;
+      margin-bottom:15px;
+      background:linear-gradient(135deg,#4facfe,#7f7fd5);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      font-weight:700;
+      position:relative;
+      z-index:1;
+    }
+    footer p {
+      color:#cfd8ff;
+      margin-bottom:25px;
+      font-size:1rem;
+      position:relative;
+      z-index:1;
+    }
+    footer .social-icons {
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      margin-bottom:30px;
+      position:relative;
+      z-index:1;
+    }
+    footer .social-icons a {
+      font-size:1.3rem;
+      color:#cfd8ff;
+      transition:0.3s;
+    }
+    footer .social-icons a:hover {
+      color:#4facfe;
+      transform:scale(1.2);
+    }
+    footer .footer-divider {
+      width:100%;
+      height:1px;
+      background:linear-gradient(135deg, transparent, #4facfe, #7f7fd5, transparent);
+      margin-bottom:20px;
+      position:relative;
+      z-index:1;
+    }
+    footer .copyright {
+      font-size:0.9rem;
+      color:#aab0ff;
+      position:relative;
+      z-index:1;
+    }
+    footer .copyright span {
+      background:linear-gradient(135deg,#4facfe,#7f7fd5);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      font-weight:600;
+    }
 
     @media (max-width:900px) {
       .hero {flex-direction:column-reverse; text-align:center;}
       .hero-text {margin-top:40px;}
       .hero-buttons {justify-content:center;}
-    }
-  </style>
-</head>
-<body>
-  
-    /* ---------------- RESPONSIVE ---------------- */
-    @media (max-width: 900px) {
-      .hero {
-        flex-direction: column-reverse;
-        text-align: center;
-      }
-
-      .hero-text {
-        margin-top: 40px;
-      }
-
-      .hero-buttons {
-        justify-content: center;
-      }
     }
   </style>
 </head>
@@ -592,23 +635,21 @@
   </nav>
 
   <!-- HERO -->
-  <!-- HERO -->
-<section class="hero" id="home">
-  <div class="hero-text">
-    <h1>Hello, I’m <span>Mikiyas Getaneh</span></h1>
-    <h2><span id="typed-text"></span><span class="cursor">|</span></h2>
-    <p>Welcome to my personal website! I specialize in selling brand new and used iPhones, accessories, and professional iPhone repair services. Discover my work and services below.</p>
-    <div class="hero-buttons">
-      <a href="#contact" class="btn btn-primary">Contact Me</a>
-      <a href="#portfolio" class="btn btn-secondary">See Portfolio</a>
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Hello, I’m <span>Mikiyas Getaneh</span></h1>
+      <h2><span id="typed-text"></span><span class="cursor">|</span></h2>
+      <p>Welcome to my personal website! I specialize in selling brand new and used iPhones, accessories, and professional iPhone repair services. Discover my work and services below.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">Contact Me</a>
+        <a href="#portfolio" class="btn btn-secondary">See Portfolio</a>
+      </div>
     </div>
-  </div>
-  <div class="hero-image">
-    <img src="images/profile.jpg" alt="Mikiyas Getaneh"/>
-  </div>
-  <!-- Particle background -->
-  <canvas id="particles"></canvas>
-</section>
+    <div class="hero-image">
+      <img src="images/miki.jpg" alt="Mikiyas Getaneh"/>
+    </div>
+    <canvas id="particles"></canvas>
+  </section>
 
   <!-- ABOUT -->
   <section id="about">
@@ -726,8 +767,8 @@
     </div>
   </section>
 
-  <!-- MODAL -->
-  <div class="modal" id="modal">
+  <!-- SINGLE FIXED MODAL -->
+  <div id="portfolioModal" class="modal">
     <div class="modal-content">
       <span class="modal-close" onclick="closeModal()">&times;</span>
       <h3 id="modalTitle"></h3>
@@ -785,7 +826,7 @@
     </div>
   </section>
 
-   <!-- FOOTER -->
+  <!-- FOOTER -->
   <footer>
     <div class="footer-glow"></div>
     <h2>Mikiyas Getaneh</h2>
@@ -802,102 +843,113 @@
     </div>
   </footer>
 
+  <script>
+    // Typing effect
+    const typedText = document.getElementById('typed-text');
+    const texts = ["Selling Brand New iPhones…", "Repairing Phones…", "Accessories Available…"];
+    let index = 0, charIndex = 0, typingDelay=100, erasingDelay=50, newTextDelay=2000;
 
- <!-- MODAL -->
-  <div class="modal" id="modal">
-    <div class="modal-content">
-      <span class="modal-close" onclick="closeModal()">&times;</span>
-      <div class="modal-gallery" id="modal-gallery"></div>
-    </div>
-  </div>
+    function type() {
+      if(charIndex < texts[index].length){
+        typedText.textContent += texts[index].charAt(charIndex);
+        charIndex++;
+        setTimeout(type, typingDelay);
+      } else { setTimeout(erase, newTextDelay); }
+    }
+
+    function erase(){
+      if(charIndex > 0){
+        typedText.textContent = texts[index].substring(0,charIndex-1);
+        charIndex--;
+        setTimeout(erase, erasingDelay);
+      } else {
+        index = (index+1)%texts.length;
+        setTimeout(type, typingDelay);
+      }
+    }
+    document.addEventListener("DOMContentLoaded", ()=>{ setTimeout(type,1000); });
+
+    // Particles background
+    const canvas = document.getElementById('particles');
+    const ctx = canvas.getContext('2d');
+    let w = canvas.width = window.innerWidth;
+    let h = canvas.height = window.innerHeight;
+    const particlesArray=[];
+    const numParticles=60;
+
+    class Particle{
+      constructor(){
+        this.x=Math.random()*w; this.y=Math.random()*h;
+        this.radius=Math.random()*3+1;
+        this.speedX=(Math.random()-0.5)*1.5;
+        this.speedY=(Math.random()-0.5)*1.5;
+        this.color='rgba(79,172,254,0.5)';
+      }
+      draw(){ctx.beginPath(); ctx.arc(this.x,this.y,this.radius,0,Math.PI*2); ctx.fillStyle=this.color; ctx.fill();}
+      update(){
+        this.x+=this.speedX; this.y+=this.speedY;
+        if(this.x<0||this.x>w) this.speedX*=-1;
+        if(this.y<0||this.y>h) this.speedY*=-1;
+        this.draw();
+      }
+    }
+
+    function initParticles(){for(let i=0;i<numParticles;i++){particlesArray.push(new Particle());}}
+    function animateParticles(){ctx.clearRect(0,0,w,h); particlesArray.forEach(p=>p.update()); requestAnimationFrame(animateParticles);}
+    window.addEventListener('resize',()=>{w=canvas.width=window.innerWidth; h=canvas.height=window.innerHeight;});
+    initParticles(); animateParticles();
+  </script>
 
   <script>
-    const modal = document.getElementById('modal');
-    const gallery = document.getElementById('modal-gallery');
+    const galleryImages = {
+      phones: [
+        "images/phones/phone1.jpg",
+        "images/phones/phone2.jpg",
+        "images/phones/phone3.jpg"
+      ],
+      repair: [
+        "images/repair/repair1.jpg",
+        "images/repair/repair2.jpg"
+      ],
+      acc: [
+        "images/acc/acc1.jpg",
+        "images/acc/acc2.jpg",
+        "images/acc/acc3.jpg"
+      ]
+    };
 
-    const images = {
-      phones:['phones/phone1.jpg','phones/phone2.jpg','phones/phone3.jpg'],
-      repair:['repair/repair1.jpg','repair/repair2.jpg'],
-      acc:['acc/acc1.jpg','acc/acc2.jpg','acc/acc3.jpg']
-    }
+    function openModal(category) {
+      const modal = document.getElementById("portfolioModal");
+      const gallery = document.getElementById("modalGallery");
+      const title = document.getElementById("modalTitle");
 
-    function openModal(type){
-      gallery.innerHTML='';
-      images[type].forEach(src=>{
-        const img=document.createElement('img');
-        img.src=`images/${src}`;
+      gallery.innerHTML = "";
+
+      if (category === "phones") title.innerText = "iPhone Sales";
+      else if (category === "repair") title.innerText = "Repair Work";
+      else if (category === "acc") title.innerText = "Accessories";
+
+      galleryImages[category].forEach(src => {
+        const img = document.createElement("img");
+        img.src = src;
+        img.style.width = "100%";
+        img.style.borderRadius = "12px";
+        img.style.marginBottom = "15px";
         gallery.appendChild(img);
       });
-      modal.style.display='flex';
+
+      modal.style.display = "flex";
     }
 
-    function closeModal(){
-      modal.style.display='none';
+    function closeModal() {
+      document.getElementById("portfolioModal").style.display = "none";
     }
 
     window.onclick = function(event) {
-      if(event.target==modal){ closeModal(); }
-    }
+      const modal = document.getElementById("portfolioModal");
+      if (event.target === modal) closeModal();
+    };
   </script>
-
-
-
-<script>
-  // Typing effect
-  const typedText = document.getElementById('typed-text');
-  const texts = ["Selling Brand New iPhones…", "Repairing Phones…", "Accessories Available…"];
-  let index = 0, charIndex = 0, typingDelay=100, erasingDelay=50, newTextDelay=2000;
-
-  function type() {
-    if(charIndex < texts[index].length){
-      typedText.textContent += texts[index].charAt(charIndex);
-      charIndex++;
-      setTimeout(type, typingDelay);
-    } else { setTimeout(erase, newTextDelay); }
-  }
-
-  function erase(){
-    if(charIndex > 0){
-      typedText.textContent = texts[index].substring(0,charIndex-1);
-      charIndex--;
-      setTimeout(erase, erasingDelay);
-    } else {
-      index = (index+1)%texts.length;
-      setTimeout(type, typingDelay);
-    }
-  }
-  document.addEventListener("DOMContentLoaded", ()=>{ setTimeout(type,1000); });
-
-  // Particles background
-  const canvas = document.getElementById('particles');
-  const ctx = canvas.getContext('2d');
-  let w = canvas.width = window.innerWidth;
-  let h = canvas.height = window.innerHeight;
-  const particlesArray=[];
-  const numParticles=60;
-
-  class Particle{
-    constructor(){
-      this.x=Math.random()*w; this.y=Math.random()*h;
-      this.radius=Math.random()*3+1;
-      this.speedX=(Math.random()-0.5)*1.5;
-      this.speedY=(Math.random()-0.5)*1.5;
-      this.color='rgba(79,172,254,0.5)';
-    }
-    draw(){ctx.beginPath(); ctx.arc(this.x,this.y,this.radius,0,Math.PI*2); ctx.fillStyle=this.color; ctx.fill();}
-    update(){
-      this.x+=this.speedX; this.y+=this.speedY;
-      if(this.x<0||this.x>w) this.speedX*=-1;
-      if(this.y<0||this.y>h) this.speedY*=-1;
-      this.draw();
-    }
-  }
-
-  function initParticles(){for(let i=0;i<numParticles;i++){particlesArray.push(new Particle());}}
-  function animateParticles(){ctx.clearRect(0,0,w,h); particlesArray.forEach(p=>p.update()); requestAnimationFrame(animateParticles);}
-  window.addEventListener('resize',()=>{w=canvas.width=window.innerWidth; h=canvas.height=window.innerHeight;});
-  initParticles(); animateParticles();
-</script>
 
 </body>
 </html>
